@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">Isabelle Pulse</string>
+    <string name="nav_scanner">Scanner</string>
+    <string name="nav_ai">Isabelle AI</string>
+    <string name="nav_backtest">Backtest</string>
+    <string name="nav_alerts">Alertes</string>
+    <string name="disclaimer_analysis_only">Application d\'analyse quantitative uniquement — aucun trading automatique.</string>
+    <string name="gemini_firebase_notice">Gemini (Firebase AI Logic) est en mode démonstration car Firebase n\'a pas été activé. Activez Firebase pour connecter le modèle cloud Gemini.</string>
+</resources>
